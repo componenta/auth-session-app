@@ -25,16 +25,6 @@
             "Componenta\\Auth\\Session\\App\\Tests\\": "tests/"
         }
     },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/componenta/auth.git"
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/componenta/auth-session.git"
-        }
-    ],
     "minimum-stability": "stable",
     "prefer-stable": true,
     "extra": {
@@ -44,7 +34,7 @@
             ]
         },
         "branch-alias": {
-            "dev-main": "1.0.x-dev",
+            "dev-main": "2.0.x-dev",
             "dev-fix/auth-dependency-audit-2026-11-27": "2.0.x-dev"
         }
     },
