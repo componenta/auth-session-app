@@ -10,6 +10,7 @@ use Componenta\Config\ConfigKey;
 use Componenta\DI\Attribute\Composition\AttributeDefinition;
 use Componenta\DI\Attribute\Composition\Capability\AuthoritativeValueProvider;
 use Componenta\DI\Attribute\Composition\Capability\InvocationOnlyValueProvider;
+use Componenta\DI\Resolver\Attribute\Handler\RequestObjectHandler;
 use PHPUnit\Framework\TestCase;
 
 final class ConfigProviderTest extends TestCase
@@ -27,6 +28,7 @@ final class ConfigProviderTest extends TestCase
 
         self::assertInstanceOf(AttributeDefinition::class, $definition);
         self::assertSame(CurrentSession::class, $definition->attribute);
+        self::assertInstanceOf(RequestObjectHandler::class, $definition->handler);
         self::assertContains(
             AuthoritativeValueProvider::class,
             $definition->capabilities,

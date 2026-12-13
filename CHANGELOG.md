@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased (2.0.0)
+## Unreleased
+
+- Require `componenta/di` ^6.1.0 and register `#[CurrentSession]` with `RequestObjectHandler`.
+- Remove `CurrentSessionHandler`. For manual registration, follow the [migration notes](docs/CONFIG4-COMPATIBILITY.md).
+
+## 2.0.0
 
 - Require Auth Session 2, Config 4 and DI 6.
 - Require PHP 8.5.13 or newer and run CI against PHP 8.5.
